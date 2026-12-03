@@ -1,0 +1,215 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1738375202168532992",
+    "conversation_id": "2111431077323829571",
+    "created_at": "2026-10-17T17:18:10.000Z",
+    "display_text_range": [
+      15,
+      23
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-17T18:18:10.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2111507070487085125"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "1757072425332723712",
+          "start": 0,
+          "username": "keleie1936601"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2111507070487085125",
+    "in_reply_to_user_id": "1757072425332723712",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2111431077323829571",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@keleie1936601 对视是亲吻啊🥺🥺"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1738375202168532992",
+        "conversation_id": "2111431077323829571",
+        "created_at": "2026-10-17T17:18:10.000Z",
+        "display_text_range": [
+          15,
+          23
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T18:18:10.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2111507070487085125"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1757072425332723712",
+              "start": 0,
+              "username": "keleie1936601"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2111507070487085125",
+        "in_reply_to_user_id": "1757072425332723712",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2111431077323829571",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@keleie1936601 对视是亲吻啊🥺🥺"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1757072425332723712",
+        "conversation_id": "2111431077323829571",
+        "created_at": "2026-10-17T12:16:11.000Z",
+        "display_text_range": [
+          0,
+          92
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-17T13:16:11.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2111431077323829571"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2111431077323829571",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 102,
+          "like_count": 3,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "对视  暧昧至极，尤其是在和有好感度的人交谈时，我是害怕与人对视的，一旦对上眼睛，我总是不由自主的撇开头，害怕我心里的欲望太过强烈吓退对方也因为我的想法过可耻心虚去不敢直视对方的眼睛，"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2023-12-23T01:45:30.000Z",
+        "description": "叫我丸子就好 \n偏爱@SamuelYuasaL",
+        "entities": {
+          "description": {
+            "mentions": [
+              {
+                "end": 23,
+                "start": 10,
+                "username": "SamuelYuasaL"
+              }
+            ]
+          }
+        },
+        "id": "1738375202168532992",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111507070487085125",
+        "name": "マルコ",
+        "pinned_tweet_id": "2096212188906369099",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1738375202168532992/1771547552",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2025519980977270784/8ZuZMmmz_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 1085,
+          "following_count": 390,
+          "like_count": 29306,
+          "listed_count": 1,
+          "media_count": 698,
+          "tweet_count": 5423
+        },
+        "url": "",
+        "username": "Wanzi5450",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-02-12T16:01:42.000Z",
+        "description": "/世界不能没有小猫",
+        "id": "1757072425332723712",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2111505875399835738",
+        "name": "zzice",
+        "pinned_tweet_id": "1983494624854356427",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1757072425332723712/1791541035",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2109110685435314176/8k9DQlpc_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 29,
+          "following_count": 142,
+          "like_count": 371,
+          "listed_count": 0,
+          "media_count": 50,
+          "tweet_count": 1251
+        },
+        "url": "",
+        "username": "keleie1936601",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}
